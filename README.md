@@ -1,4 +1,4 @@
-# 353Project
+# Airbnb Price Prediction
 
 ## Required Libraries to be Installed
 
